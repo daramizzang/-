@@ -1,0 +1,629 @@
+{
+  "updatedAt": "2026-12-18 17:55 KST",
+  "categories": {
+    "gov": [
+      {
+        "source": "구글 뉴스",
+        "query": "청년 지원금 신청",
+        "title": "2027년 고용지원금 | 사업주 지원 대상과 지원 금액, 신청 방법 - KB Think",
+        "desc": "'청년 지원금 신청' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yX1RvV0dqM0NsQ2dDVkhMNFItVEl2WWRJemdidGUwY1RuOFhvZkU0bU94R1ZGVzBndWVNejNxTHRmLVI0UUwwWU04Z2xZeEE3N0VVODVUeWN6bVpVYXZ2RzdJWVp2WEFJ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "청년 지원금 신청",
+        "title": "청년 지원금 최대 2400만 원 지급…조건? - 톱스타뉴스",
+        "desc": "'청년 지원금 신청' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hNnFlZ01RUjFFYm5kZmQ0UUpMMm5ESFRxQklld1hRQ2dRUWpNUkFPY1R4TlFVeHpWVlBUb25sZUMwRm16ZHVIM2ZDLTJWVEl3bzBrajRQTEtGVy1VX1IwRUl1bER0S0VCWndnbHJsQlQ1Zw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 03:23:25 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "청년 지원금 신청",
+        "title": "‘청년 생애 첫 연금보험료 지원’ 사전신청 75일 만에 10만 명 돌파 - 베이비뉴스",
+        "desc": "'청년 지원금 신청' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTDk3S1BXcHJjbzlGdG1lQTRueTdjR2FlSXVjVThMMXFsWjBBQ1lSTHFmTVRNSDNhczF0Z3hVdEUzS3dJdWcwVUJSODljWTRwVTZERGQzSUZMdEpic1l1RjVTZHpfTkFfbkVzRQ?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 23:13:15 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "청년 지원금 신청",
+        "title": "청년 첫 연금보험료 지원 신청 10만명 돌파⋯75일 만에 - 이투데이",
+        "desc": "'청년 지원금 신청' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZ3MtVi1BeGxHSTVvU2tzdW9rTGhwQXowT2RjSjZOOGxrTkM4SWw0NUZwVXJVcXhrWlVXcUpxNG5LeVJ4NVdDZ1VCNjQ1enJMbVRLdA?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 22:57:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "보조금24 혜택",
+        "title": "익산시, 보조금 24 정부혜택 한눈에 쏙!! - 시사전북닷컴",
+        "desc": "'보조금24 혜택' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OSG9YdURoSFFuTDUxbjh2UUUya3UxdFRnSmN6b3didDAyN2hBN0FoTDhLaU1KWmJDOWZDR3FZVS1NZkYzWmlVVUViU0FJbXR5?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 14:50:49 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "보조금24 혜택",
+        "title": "내가 받을 수 있는 정부 혜택, ‘보조금24’를 통해 한눈에! - 대한민국 정책브리핑",
+        "desc": "'보조금24 혜택' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81bmFoT3ZSdFZtSWQzRjRBM1l4d2NuNmdtMVFtQk5ycDFUWDd6Q0h2YUhzWjUtZWxBR3p6RFc4Qm4zalZSbVVrZlNWRV8tUW9zYkxlaVpXWVRmTDlKbTlDWi1BUGdIWTY0NGc3Sg?oc=5",
+        "pubDate": "Mon, 25 Mar 2024 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "보조금24 혜택",
+        "title": "‘보조금24’로 숨은 혜택 찾기 | 강남구청 > 강남소식 > 카드뉴스 - 강남구청",
+        "desc": "'보조금24 혜택' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BRllTN3pxcHZ5U082U2h3TXVvd2Q3MU9FaGNlRzgxc1lnLXI1RmJSaDN5WW1YeWxTdjVsMlozT2tpS0YzWG4yU0hQTTdkSWtHTlluREpCdVhxRXVkTHlkRGR6a2U4Nk4zTk4xUkQ2M19VWHpR?oc=5",
+        "pubDate": "Tue, 20 Dec 2022 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "보조금24 혜택",
+        "title": "나와 가족이 받는 1만가지 혜택, '보조금24'에서 확인 - 연합뉴스",
+        "desc": "'보조금24 혜택' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9heHlhQUtsR2tUMHloOUJ3ZHVlS0kzek9aV0FWV0U3T181cnpNa2lMQng4VnpZanNCMWNBcGNOdUFCMUNfTk5vVEdlOEE4RmN6Zmt1UXZEOUhQc0XSAWBBVV95cUxPTC1TR1Y1NDFRZXg0ZUQ4Yms0bGNDZTQtckltRGI1eVBmOHdhQXI0WktXZUJGbU51bjctSmMxaUQ1YzRiSHBVa05sRkplNzN2VG5INDJSanBUd2ZHYTVNQlI?oc=5",
+        "pubDate": "Wed, 14 Dec 2022 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "온통청년 지원",
+        "title": "국방부, 장병 대상 청년정책 교육…정책 플랫폼 '온통청년' 안내 - 뉴스1",
+        "desc": "'온통청년 지원' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Dek9QdXlDNzl2Zm00Wm53dXBHNmQtRnFId3plYjNvellSX2NueEpiQzlWVHYxSlhHRTFkSXJId2ExY0JfRWdRSUlvMHhsUFJLWHMxQ1JNamhnN2loNHdRaTRsR0gyVFk?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 01:26:57 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "온통청년 지원",
+        "title": "“현금 납부 이외 계좌이체도 가능해야”-사립대학 증명서발급수수료 납부방식 개선 - intn.co.kr",
+        "desc": "'온통청년 지원' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVTEU2cnBQWUdDdldlRVVuWTZfVmVWX3RwZ213Z0lTSGQxMVI2U1JQUnByT2Y4RjV4QkhNd096aWNZT2NvcDFlekV2cWlkMnlNSnBmWjNXTUFrRDIyQTNlSmpHZmFuNGx6dFE?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 02:19:38 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "온통청년 지원",
+        "title": "\"청년정책 통합 플랫폼 '온통청년', 지난해 방문자 반토막\" - 연합뉴스",
+        "desc": "'온통청년 지원' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42NEZBMG5ZQm83NE1mU01EZVYzMlBlOUJuSlhGSWFBTEF2amk1dVhUbGVGTVltUUFIZjduMnE1WmVwMkxabFp1cXZDR2tudDg0eUdZaUl3aGFwMU3SAWBBVV95cUxOT3o3OUhjOEw5QWRYU3lQZ0hHUXVwMEtvUDBRVGlfOHhIOW1meFBBV0gxdGVwLU1BNDdwRHpGNFF2cWpWUWMyUzAxYXcxdWlPMjcwbzZRY3JZa0RnRkIxYnM?oc=5",
+        "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "온통청년 지원",
+        "title": "사립대 증명서 수수료부터 청년정책 알림까지…권익위, 이용 불편 손본다 - 뉴스후플러스",
+        "desc": "'온통청년 지원' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VY0JhVDBKMTlwRVItc3hVclZ0RnRqYmdIWUJJbnZaOUJhbHFvdW9IajJ1eUYzU01TNnJjZUJMN01NaXRTQU5NbnB4ZDhrRGxNTlpLM1lPY0JqWE5wQ0FDQnpQeUgxQzlQcTY2aTFB?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 07:55:00 GMT"
+      }
+    ],
+    "card": [
+      {
+        "source": "구글 뉴스",
+        "query": "신한카드 캐시백 이벤트",
+        "title": "신한카드, 디지털 구독 캐시백 이벤트…AI 서비스 최대 1만5000원 - 뉴스핌",
+        "desc": "'신한카드 캐시백 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5scWs5WkpCNWJrRDdWb2Z4b3A0dFF1cWc4VE9tRUxZQXo4ekFNX3Z5dG9WY0poUXotNGJibnFLLXpkUnFncXhVbVQ3TGtSNzhhNmVlNmJnOUQxbTA4?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 06:40:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "신한카드 캐시백 이벤트",
+        "title": "[카드] 신한카드, 디지털 구독료 부담 낮춘다…캐시백 이벤트 - 프라임경제",
+        "desc": "'신한카드 캐시백 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vODBWM2RTRFZEWm5qT2lxLU5MLUNmZm82ejJBRmZpaFo4cWxUVVI2OFROeU9KQlRLWHViZnNrSjRBemVNaTJpNTI1TWo2N3ZzNWpEZnI3aE1uLXViRDlYdEVrTFV3YmYwSkZwc29xNkFCdw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 00:23:34 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "신한카드 캐시백 이벤트",
+        "title": "신한카드, 디지털 멤버십·AI 구독 캐시백 이벤트 - 중소기업신문",
+        "desc": "'신한카드 캐시백 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSjdOYUE1X1lMMFYxTTlrWkN3QVZHVzUtakZ4MGxBUFd4OE9kTE1ha3lzdWdSY0pBdUNjT2lvMjNfdnZYRDZnNDljRTlla210TzZJMUpDT0NNaEtOaEtKWjc3c2EyTnh5UTJYVA?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 04:36:06 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "신한카드 캐시백 이벤트",
+        "title": "“구독료 돌려받으세요”…신한카드, 디지털 구독 캐시백 이벤트 - 더게이트",
+        "desc": "'신한카드 캐시백 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNeUFfbExiQ3V1anQ4TVFjdU0tcldSYjJ6LTRtX2w5OHFpaklySVhnbU1ERUFaME0wcjl1M1pSbjJENU93RkoyVUNQcm1jVk4wZkg2X1dEendoeHdXeWRYTnFRQkVyQ0cx0gFsQVVfeXFMUG1WLVpXSDRBYTlKTm9LWE1CTkkzUmJQZ0ZZOFk0eHl2Vjc5X21LRV8wOVlUUjU0RU00WjRLYTczZkhkNTMtVnJuNUdSOFJVbDVwcTUwU2Q4Wm1NWVpKazFzTVhUcjdKYlVkRHlB?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 04:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "현대카드 이벤트 캐시백",
+        "title": "[카드업계 동향] 신한카드ㆍ현대카드ㆍKB국민카드ㆍ하나카드 (12.17) - 위클리오늘",
+        "desc": "'현대카드 이벤트 캐시백' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LbUZwQ18xZFFrU2JJRFJwSEdvcG5QLVVNM1FBeEhUbXQ2T0JPYmRBbE8yU1BOa2lEM3ZuYkxLUUkxeXpSYkU3V1UzQU83R1ZOcEt3cGlBbzBPQnNUN1pnTERiRDAwMkZwYXJONFB3?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 02:50:58 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "현대카드 이벤트 캐시백",
+        "title": "진화하는 카드사 마케팅 ‘캐시백보다 앱 락인’ - 대한데일리",
+        "desc": "'현대카드 이벤트 캐시백' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45N3dTNmszeFQyU0FyN3ZyOWlLaXNtRWswRFhjdk5iQlFqZVNwcWtWNXhsTTFzOG5XR0E2eXhBRTJ3dUE5XzR0ejI0dGFQYlRNQVVvbFl1Z2MzS09JZTZmM3BYUXp6aHhRZjNF?oc=5",
+        "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "현대카드 이벤트 캐시백",
+        "title": "[#금융톡톡] 삼성금융 '모니모-에버랜드' 결합 이벤트·현대카드 '1020 공략 체크 3종' 출시·하나카드 '해외 10% 즉시 할인' 확대 - 뉴스웍스",
+        "desc": "'현대카드 이벤트 캐시백' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vdzVVRDdvaTNsNTdfMjhOSlZhTmJPZWhHd0dXRll5TlhRdWcwUnlWR1hueHpxU0gzUUppZFFEaV85Y3Z5RTBfZjEzVUYxT044eDBLVnYxbnRBeXEwcHExajlBS0g5M2EzWGlqZW5lb9IBc0FVX3lxTE5WRkJZODd4RzJ6Wm1BUUxGUThYOXRkU09HdjRZVE5kdFZ3LXl4X0U2alhvVkpqY2YxZll4b1FtdGFfY1lsaVhQZzRTOGt2aldsMEY3c0FrcHRoSmRfRkw5YWNOQTU0UGR6MW9tT3BtSUxpVTA?oc=5",
+        "pubDate": "Tue, 28 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "현대카드 이벤트 캐시백",
+        "title": "현대카드, 10월 할인 및 캐시백 이벤트 진행 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+        "desc": "'현대카드 이벤트 캐시백' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkeWZvcTcycW82TXdPa1hsZmp0aUdUVFM1dzZqTFJvOTRFSkhLQzZHUS1MbC1fbUJ0RGhkSGFLTkhZbHAyR0lOS2d5b2dydC1seFBnQllLRllfVFA0QzVXbGlFbkdIN1hWS0pmZDdEOA?oc=5",
+        "pubDate": "Thu, 12 Oct 2023 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "우리카드 하나카드 이벤트",
+        "title": "[오늘의 카드] 우리카드·현대카드·하나카드 - 파이낸셜리뷰",
+        "desc": "'우리카드 하나카드 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hbmxsa0REZ2drN1JpN1dpQ1BXMW5JdnJndGNfR3hET1lfU3c4czF1SXFxR1hCWjczcjhCbW5KLWpfMlVwV25qSi1vUS1JUW1NaDUyRUdSbW8tR2ZaT3dFX2phbnpjZVV6NEVFYW5Ea08yaXl3ZkE?oc=5",
+        "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "우리카드 하나카드 이벤트",
+        "title": "[카드브리핑] 비씨카드, 온라인 소비데이터 무료 제공 이벤트 실시 외 - 서울파이낸스",
+        "desc": "'우리카드 하나카드 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuYVNRN01sOFVPelAwTWs0ay1rM2F0QnZkM2h2anRUVlptNFJ1dlV3OWZnNXBUWGNxeDVjcm1HSHJGTlNrTi1Jd0VSRmJyWXBRQkJWMlEyT29wRVNSbFVLOHFHQXNlUFBvT0E?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:15:23 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "우리카드 하나카드 이벤트",
+        "title": "[카드News]비씨카드·하나카드·우리카드 - 메트로신문",
+        "desc": "'우리카드 하나카드 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Sb05MbjRxQUYtU3diS3E5ZGRPaU5TY2FkSnl6ZXo0bzdZeEN5azhDaDJTdlRJS3hYZmFXaVYwM0h5cEk5TGwzTmUwT0lic2U5YzBpWTZtcjBNSFRxcGl5dg?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "우리카드 하나카드 이벤트",
+        "title": "[더밸류 브리핑] 오늘의 카드업계 소식...우리카드· 하나카드 - 더밸류뉴스",
+        "desc": "'우리카드 하나카드 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJalVHWFh6WTN3d3NaY3AxTExPZHFfaTFOLXJ2dDRxVGQ5UVNNT3RjOWJTV1JFeThMVnk4MS1jZ1dBNzlFN1dKT0pSNVhvMkNZdWlaLQ?oc=5",
+        "pubDate": "Wed, 12 Aug 2026 07:00:00 GMT"
+      }
+    ],
+    "life": [
+      {
+        "source": "구글 뉴스",
+        "query": "K-패스 교통비 환급",
+        "title": "울산 70세 이상 버스비, ‘탈 때 무료’에서 ‘타고 나서 환급’으로 - 울산저널i",
+        "desc": "'K-패스 교통비 환급' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zeUY5WjZ3Tlo2c2RQM0xJemlkN0p5clRPVHhfVmtJM2ZQbVd1LXRkSVpvMmFZTldLV1VZcm0zeXRPVTBPaDR2cXN5aDNfMC0wTmlicTJTRzJwMHpDV3NvWFh4aU1DS3lIMG41QXhEUGRuTk0?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 00:45:14 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "K-패스 교통비 환급",
+        "title": "12월 1일부터 중학생·고등학생도 교통비 돌려받습니다｜청소년 모두의카드 K패스 20% 환급·카드 발급·지역별 혜택·신청방법 완벽 가이드 - 네이버 프리미엄콘텐츠",
+        "desc": "'K-패스 교통비 환급' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHZlYi1lckg1TEFfZjBmMjE5NHRyMkgtaXd4dGIzZ3p2UzNLNl9naFd3ZmZGczN1bnV2VmpQMGx5c0ptV01tSHlBOHlvX0hTQW5fdldHMVhxRG43emdUV0Mya3pCZDBkSnBiSURHekFtTGtpQzNZRnRDREFWU3RYRU5CZjhQalFOcGNF?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "K-패스 교통비 환급",
+        "title": "울산 70세 교통비 전액 환급…'월 60회' 제한 사라져 - 연합뉴스",
+        "desc": "'K-패스 교통비 환급' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6QmVoM0ZrSEEwVnlsVG5wSlB5bTF1NFo0Q1Z2QnBqRDJ0T2JaWVVkOXhCVUt4Ui14NzdJR3BUT2w4ckN1ZEpiakNhc2JFa25ZV0ZCRTlmcE5iQXhpVG9jUUF2RWNJa0JOUlo3WkNhbEhJTzTSAWBBVV95cUxQa0l6ejA5Um1QZ2V2WnVtZWxVYUhjUkk2NlFBakh0T2NZM1VBZTlYS1ExTk5sYmpQSklFX1ZBSzA4YklxM2FsMW5GWEVPcWdkSmlaOUJOV0ROWlBZNUxjd1E?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 06:36:13 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "K-패스 교통비 환급",
+        "title": "인천시, 1일부터 인천 i-패스 환급 대상 청소년까지 확대 - 인천투데이",
+        "desc": "'K-패스 교통비 환급' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1USkx5LTVrYzNzZ1BGRUYtRmVpTkRkQ1NSSGNQYXZ3RjAtcVNuNW5DTWoySkJkN2t5MlJpdVFqU2kyYkIyV3QtalRMcXZCUTZRWFJJYjZ1aDlXRmg3XzNTR2U0TXVjeVJzNVJhNi1aeXo?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "알뜰폰 특가 이벤트",
+        "title": "[유아동브랜드트렌드] 키즈워치폰 우들, 알뜰폰 ‘우들 모바일’ 출시…통신사업 본격 진출 外 - 베이비뉴스",
+        "desc": "'알뜰폰 특가 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fOGpESlI0dGZxQk8xTnVsSUQ5YkNPTHdhdWdpQjJLdEFSTlNKWm5DdEpqUktfbDE5a3F1RjhGaVhaSWxpTS1IUnZnTUpJLTM2a2xtZXlNZzBTZjVGSndCZThqVWhsMVNiUTFCdQ?oc=5",
+        "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "알뜰폰 특가 이벤트",
+        "title": "우리은행, '우리WON모바일' 7월 대규모 리워드 이벤트 실시 - 전자신문",
+        "desc": "'알뜰폰 특가 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QVTlNRGRBSkJpTkI2MXdGcGk5LURnRVpWWEUtU1FYU3pHTmswdUwwSU1Bb0I5c3U4Q2xvUG4tbmFrSC1rX1NENTZKRFNDdw?oc=5",
+        "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "알뜰폰 특가 이벤트",
+        "title": "“통신비 0원의 기적”… 우리WON모바일, 8월 청년 파격 이벤트 전격 개시 - 스마트경제",
+        "desc": "'알뜰폰 특가 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wY1IwN2VJS1RKajgwNEVRQXlsTzRGa2MzOUR2aGdUV1c3WXBFUDZlWElucFdDRVF5RS1IbUMxR2xQeGJVMUswanNUTTQwUjhONGUzUzJCOV80T3BKV0tSaVFIV19QRHhmRGdEY01ubw?oc=5",
+        "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "알뜰폰 특가 이벤트",
+        "title": "'마이너스 요금제'도 등장···고객 기반 확보 안간힘 - 뉴스웨이",
+        "desc": "'알뜰폰 특가 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RR2ZuY3RVd3ZyNlNSUERfN1l4dzYxR1lnWGxkYWhVUzdJanhjcEV1ZW1nVFhibkhCbHlkV1JfTGhpTWlzOVRmdHlOajdqcGRTSWFacUxBS0NKOEhURVE0M3p5cF9mMnBQZUE?oc=5",
+        "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "통신사 멤버십 할인",
+        "title": "매드포갈릭, 'T day' 프로모션…T멤버십 최대 50%·VIP 최대 5만원 할인 - 핀포인트뉴스",
+        "desc": "'통신사 멤버십 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zTUl5STVjVWJEX1B3X3hpS2RldkFXLXQ1T2tBLXZYMVRZbl9rTGZnSlVoZ3Vyd2paRWRWWWp0dTJVX1VLdkhjbzdJYUZDWXVXQm83OEJVQVBlQmhTbEdfV3ZLNEw0SmY4UWNXUEdld2ExWXPSAXdBVV95cUxPeHVOSGtjRnNuYm9IcWhNdThKcHRIeDVsN2J6Z3VaZW0wbmNBLWZ1ZXp1SUtUNEJ0djdvQkRjWlNsZ1hUczhyMzZVbnF4bnA1eXpFaHA5Nm5yMjlyVmh0MkFBYWZhaHhjcWFrbTcyUmk4ZUJuVzA4WQ?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 04:39:41 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "통신사 멤버십 할인",
+        "title": "\"빙수·피자·편의점까지 반값 할인\"…'알토란' 같아진 통신사 멤버십 - 한국경제",
+        "desc": "'통신사 멤버십 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTFFhTzdJVWFfYmt0ZTRleGxLVzZnNV9EMm5DSXhIZEJoeWpzYzMyek9PR0JLX1dyZHFhdU96V2pmRGhrdDU5VFNab2FKU1Iwb1hpV1FnZnJLdw?oc=5",
+        "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "통신사 멤버십 할인",
+        "title": "통신사 멤버십 할인비 ‘0원’ 뭇매…정산은 본사 ‘화살’은 3형제로 - 한스경제",
+        "desc": "'통신사 멤버십 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBObEs1V2gzUUtrQ3NRaXRlY25kX3BSejVqZS1iRjFIYTZkdnZOX0dYWGVTZkV4b2g5WlZiaThVRURvRjhXZDdleU5IT0Jzd0VMOGpZMl8tcEtlQ1NYMmRjT3Q5MzI5SHZOaUpv0gFvQVVfeXFMT3Q0V2N1NnRxVmZFdzVJUjVxc3hIc1FpeDhTWEx3TWxEVDIta0dDdEZ5VUxmeXhzbVY2Q0gtaU8zVUQxQVgxVmFrV2Q3OGxfeU43R19TOU15b0JILWRHYUJGdGhDQ2FpSURaUjhEbllF?oc=5",
+        "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "통신사 멤버십 할인",
+        "title": "통신사가 생색낸 멤버십 혜택, 가맹점주가 할인비 25~50% 부담 - 세계일보",
+        "desc": "'통신사 멤버십 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QTmFMVFVOOFpzYjluaDJfdXVrdTdNQUJrSGRrQjR4WG83MmFRal9feUFVUWIyZEpreDJYY0pNLUVibU5TcDlFaTctRGUyMW5fVS14em5QeU3SAVRBVV95cUxNVDZ5Zk9kLUhQenFoYld4by1jdVYxMDktQVBTbTFfeFdlV05lbkp4Sk9uVkFkb2VoaEh6UVRmdzAzUFBxOHMtX3ZiRUVRblFQTzMxRXE?oc=5",
+        "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT"
+      }
+    ],
+    "culture": [
+      {
+        "source": "구글 뉴스",
+        "query": "무료 전시 고궁 무료입장",
+        "title": "이번 가을 어디 갈까? 서울 4대궁 무료 개방부터 단풍·야경까지! - 서울특별시",
+        "desc": "'무료 전시 고궁 무료입장' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOW1XSGgyY2dKeXJacWstVlo5WUdob2tSVjItZkdjU3VrX1dpWlp0aWJDQ3NnVkZyUHJoNmxKVkZSbFNobk1tNmJiQ1dVSm5jeUdocGt4N3E?oc=5",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "무료 전시 고궁 무료입장",
+        "title": "경복궁·서대문형무소 공짜?…광복절 당일 가볼 만한 무료 혜택 명소 - 아주경제",
+        "desc": "'무료 전시 고궁 무료입장' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vOVh3cXUxSmgzZXhtRGhCNTQ3MEJJSXc5NmxGeGY0TXlNdWFOc3BXZ0wzaUtPN1J6RkdRWmN2aUJET1FnMzJYWXhQVWFSRG53UWIwNnQ0UmFCUdIBWEFVX3lxTE9Jc211Tm9HTWx4M0hqUHJiZ245NFl0d0JwQkpfRjFSNVhLOXl4QkxodU16UElPVWNTWkMyTktnajgxWC0yX0dhb25YU2VxS3pCV25BZ2RyQUU?oc=5",
+        "pubDate": "Sat, 15 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "무료 전시 고궁 무료입장",
+        "title": "설 연휴 무료로 운영하는 서울 문화 명소 4 - 에스콰이어 코리아",
+        "desc": "'무료 전시 고궁 무료입장' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85SHFvbFFSSFpyM0Z2ZlB6QmQzVm1waFBWVmR4RVpjT1kwWEpLam04bE9TX0VUenVzd0FNUXk3UWZackxxSWZsNnVYZm9YWGhkMl9QcVV1T3ktUQ?oc=5",
+        "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "무료 전시 고궁 무료입장",
+        "title": "설 연휴, 한복 입고 고궁·수목원·유적지 무료 입장하세요 - 뉴스컬처",
+        "desc": "'무료 전시 고궁 무료입장' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00clFFNFJPQmM0N0VTMkpwdUlReURVWk0zcFl1VWRONTViRTh3S0VEZmZJUUR1SHlRU0Uwb3F5aFd5QzE2Xzh6NWNjUkVPb3VrY1RQSHA4YzlvQVduTmpDTlEybmM4Zw?oc=5",
+        "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "숙박세일 항공권 특가",
+        "title": "네이버, 여행 슈퍼위크 진행…항공권 최대 90% 할인 - 전자신문",
+        "desc": "'숙박세일 항공권 특가' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xNUk0RXZRbE1IQW43eU54XzVpUTZWVUdFTGhhY1FSVXMtbGg5ODUyeE1abWdMTFlFNU9ReS1zLUVJU1BsUTVwYi1HVjVZZw?oc=5",
+        "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "숙박세일 항공권 특가",
+        "title": "트립닷컴, 11.11 메가세일 시작…제주·도쿄 항공권 1,100원 특가 - 스타트업엔(StartupN)",
+        "desc": "'숙박세일 항공권 특가' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mSklRZWw5Z25nUklGeFoxQW5mbWJfLUhzYUVmODV3UkpnU0w5aWtOUWFoSVVOcHJlQXBzM05FR21ubjhoejRMLXdYWEIwcExOQ2t6b19BbHpldHZIdWpxWEpmM25vakJX0gFsQVVfeXFMTm5fUWlENlREckxvUUZUcDZjc1FMZy1lbVREX0kybXNTeV9fVWZzbktPYVB0ZEdFRjF6aTVENFdvNGVIRFIwaXd6STNpNWNpakI3Znk2WDBrR3EyaUhJVUh3SFNMcHo2QVJYeFFO?oc=5",
+        "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "숙박세일 항공권 특가",
+        "title": "“항공권 1,100원·호텔 80% 할인까지!”…여행업계 ‘블프 특가’ 쏟아진다 - 투어코리아",
+        "desc": "'숙박세일 항공권 특가' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85aGFDeVZfcGEtRlE4SVlISWl1S0QzMXJSSXRZSDk3dE9OWWdKNUdhbG41cEVmQlNia2RSdHJ4MmxRcWN0d0h4WTNpanBpa1NaNVdjcU82cXgtR1pmaWRhaHNLNzRQeGRTeWhVVVBB?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "숙박세일 항공권 특가",
+        "title": "에어부산, 겨울 여행 부담 낮춘다…항공권부터 호텔까지 할인 - ER 이코노믹리뷰",
+        "desc": "'숙박세일 항공권 특가' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjbE8yT0o4aHE5MVVVbzhCU3JfeHo1NElMODVxOGdjVzlkQ0JiS3VidTFKT0FQSFlmc2toRGgzckwzZzlMbXo3bmMwWUVzRk9PWXVseTY3V1lsYVgzY2Joam9PVzQ2dlQ1b2U1MQ?oc=5",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "영화관 할인 쿠폰",
+        "title": "6000원 할인권으로 부모님과 영화관 나들이 - 정책브리핑",
+        "desc": "'영화관 할인 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fLXRxam91M0xleEFzcHdTUWVlcndKSWlMcDQzblJnY3lUQ2tWT2dWZ3Fxc0NqRldxVEZXTGIxTFVhbm1JUmhyTGFfdVdLSkJSa3NQODVCQ3FoVzUzYl9ndXFCNG5CZ2d5ZWc?oc=5",
+        "pubDate": "Fri, 24 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "영화관 할인 쿠폰",
+        "title": "영화 6천원 할인권 225만장 배포…13일부터 1인 2매 - 연합뉴스",
+        "desc": "'영화관 할인 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdktRbEpQel9aLUF2aUwwYTQ1NkEzN0ZtUDhvMlpyWUgyclRtN0tleW9VeXNBODFFUktxWFJSWTVEdHdBQTM0aFhiSW5MUUd6YV9BN01EM3dTNkXSAWBBVV95cUxNeXo5N1ZlMndid0FCQjk5WmFobF9vdlhNLTF0TEV0bFY0MHlRNzAyeEpJRG9Qc19Sakc4azV6NmdVTjV1YmFfVEN5ektMY2F5X0lSeVBPR2J6dloxVDNwdXg?oc=5",
+        "pubDate": "Fri, 08 May 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "영화관 할인 쿠폰",
+        "title": "“할인받고 영화 보세요”…문체부, 6000원 할인권 13일부터 배포 - 경향신문",
+        "desc": "'영화관 할인 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4MFZQUjVfNWxOeXBzMlRzM0pkMmJjT3BSV0dES0RfcVpvT1JGQnlBTUhidlRranFDLVpvNll0TU82aTN0N05xVHR4WmhuSmU2WmNmRkNHczEyZ9IBX0FVX3lxTE5OMHBtTU5oNmE4aEFRVnRBZFh0Zkc4OUNEcDFUdXR6UUgtZG5zQVk3RUVpOS1nQkgyVEZLeUhMOTY1UndUdXFwR0ZZNzBPclpGQVNRVUhaTXBMSWgybmsw?oc=5",
+        "pubDate": "Fri, 08 May 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "영화관 할인 쿠폰",
+        "title": "영화, 커피 한 잔 값으로 본다... 정부 할인권으로 4000원에 - 조선일보",
+        "desc": "'영화관 할인 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVhqNU9idXc1TmlYWE9tM0hKbmxNNVlkVFVwb2tuc3pYOXJnajNHRUVKSm1Rb0ZHS0puQUlCQW5BWlpfSUo3ZUgtMDNBSDQ2bUd0cE9jb185QWxYX0V5WE9oN2I1X1VIWHZaQW53V0t0Q2xDYjZ6akMyQWx6UlM0VjdEOGJKOFU5LUlJUG1tVDVMUzVO?oc=5",
+        "pubDate": "Sat, 09 May 2026 07:00:00 GMT"
+      }
+    ],
+    "cafe": [
+      {
+        "source": "구글 뉴스",
+        "query": "메가커피 컴포즈 할인 이벤트",
+        "title": "메가커피와 컴포즈커피 무엇이 다를까 - 브런치",
+        "desc": "'메가커피 컴포즈 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBObU5JTXlaeTdHZVJHVmo4bzBEUUdsaFFVSzJxeG82NjJZZlg3dXFzRFNwNElXaU43Zjg1U2VnQllRLXBPQkpoOURn?oc=5",
+        "pubDate": "Tue, 26 May 2026 19:18:45 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "메가커피 컴포즈 할인 이벤트",
+        "title": "BC카드, 일상 소비 할인 '마이태그 이벤트' 진행 - DealSite경제TV",
+        "desc": "'메가커피 컴포즈 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rU2FQXzc4WjdGQ3VtMDhrTk9OMjl2clpMMTNVVG5ucEphWjkxaHRkTEtKbWNkOU5lQ0JfTnozMDdMdTZTSHVHVDlmZ0hzQm5LUy05UEtB?oc=5",
+        "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "메가커피 컴포즈 할인 이벤트",
+        "title": "수능 스트레스 극장서 날리자…CGV·롯데시네마·메가박스, 수험생 이벤트 시작 - 일간스포츠",
+        "desc": "'메가커피 컴포즈 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yM21IZ0Q1dUNld1NUcEY2M3FqeWF1b1FzMTljTERiR0t4V194SkRVVXlFY1M0ZHFYQm1PM3FfMTdXN0F1MHFLc3BVTXNKanZ4N2s4T3dwa3BLNGM?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "메가커피 컴포즈 할인 이벤트",
+        "title": "BC카드, 6월 ‘마이태그’ 이벤트 실시…학원비·쇼핑·외식 할인 강화 - https://www.thedailyeconomy.kr/",
+        "desc": "'메가커피 컴포즈 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03Umhxck1jSUxsRGJqS3VzNWlwMmdzUlFYMlc0QVJ0VU5JRWFQY0hNUEthMHdZTzhOWVZUakRCYUxQTVZseVFKVjVPa0xPN0hNSTNqSzFzZ3RUWk5rY2tLeDlPYjMzUHA2Nm0xcWdpaTA?oc=5",
+        "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "스타벅스 할인 이벤트",
+        "title": "스타벅스, 앱에서 연말 먹거리 판촉…사흘간 일부 상품 40% 할인 - 뉴스락",
+        "desc": "'스타벅스 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxTWZXS2pacVIwb3Voa0NnU1NlQktIOElUVzRkZUUwbTRuU2tiSnFxVmJvSDJ6NWxnZjlKWk1rV055VTFXTGtSa3VSdzlGYmZvQWxqQUUtN2l4YkFJV05mbmFVUllhdXVrNEV0Vg?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 05:15:01 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "스타벅스 할인 이벤트",
+        "title": "스타벅스 자주 가는 사람은 꼭 확인하세요…음료 20% 할인에 네이버페이 20% 적립까지 시작됐다 - 네이버 프리미엄콘텐츠",
+        "desc": "'스타벅스 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczNqMGptWWhXUWhrOEQwMEpzcmpMMEg4bzRKSWtheVBUeFlrVjB1OWhYZ2VtMDlzTTVCVng0UEgwNGhQaXgyYXpHd1o4QUtvTk9tR3NXT01RNlpULXQzTmlnZ2RkeFRRa1dfYzRfNndkMTlZdlBVN0pBb2hXMHNaamRYMjB1dThIbUFn?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 22:30:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "스타벅스 할인 이벤트",
+        "title": "스타벅스, '세계 커피의 날' 맞아 커피 증정·할인 행사 - 연합뉴스",
+        "desc": "'스타벅스 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xSzBUOUJRNnBSYkplajlIYlFkQ3pXOVZkdTBCRDltSkdZX2dYVV9udC1Jc0NHbGRHWV9lazNVV0VmYnk1anV6Q0E1SEhfR1lqWDEzZWF0dnIzNGPSAWBBVV95cUxPMXJEZ1BWOFNQMkM0N0VnRHF4S3AtVkphSEpqbmNBMWhHaHdWR3djX2NVemNIMWk5UDhrRGs2UTFKN2pWR082ZW56dzhRSjgxSWVDWmY2WFlyUEltNzdLdDI?oc=5",
+        "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "스타벅스 할인 이벤트",
+        "title": "스타벅스, 여름 프로모션 시작…신메뉴·27주년 이벤트·굿즈 할인 - 아시아투데이",
+        "desc": "'스타벅스 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IMWFuTjNTRFZGQTRmb0JXWjVlWnVORTA5dkU2SjYzLXltMllfN2VENWIyaF9say1KeFNqbzU4Qm5vV2Rma2R5dUd3T0hySnRqRkJleDI0QnU2bFpMWGZLN0VnRmNPbERNbDA5Yk9R?oc=5",
+        "pubDate": "Mon, 27 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "매머드 텐퍼센트 할인",
+        "title": "2000원짜리 커피 얼마나 팔렸길래…스타벅스 턱밑 쫓아온 ‘이 카페’ - 서울경제",
+        "desc": "'매머드 텐퍼센트 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSFBTYWhEUzVxTENVSmtBdWlabTdXOU5Pd0pXbXBtVFNvLU5UbGxXX3BrLTdWUWlNTzQwbmF2RW5IX3dwcTNyUGJvMmJJRDB5elHSAVNBVV95cUxOU3RFNGpuY1IxdUhfUkYtQXY3RC1SZ2ZXQTNOaF9hS253NEhlUjZYMGRRX05CNng0aHFVSEcwTXRrZzVQQzU2c21QVUlRYnVRcXJFUQ?oc=5",
+        "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "매머드 텐퍼센트 할인",
+        "title": "메가커피, 앱 사용자 역대 최대…결제액도 스타벅스 턱밑 추격 - 이투데이",
+        "desc": "'매머드 텐퍼센트 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51UWdNQ0lyMXUwWEozcGFZOUxBZWo4MEkydUhRbWsySGNPS01reGtVcUVXTEtvaWhxOVN1eVg5b3VEcEpWTzNZd1c0NU10WHBDbDI4OA?oc=5",
+        "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "매머드 텐퍼센트 할인",
+        "title": "메가MGC커피, 월간 앱 사용자 최대…결제액도 스타벅스 턱밑 추격 - 뉴시스",
+        "desc": "'매머드 텐퍼센트 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HbDR6aGcyd2c2VXJkNHFmWURkQzBWY2lpVjZSeXhIcjFMU01oeXBMdE9CcGRLZkIxQUJTWWtsM1dlVlVtdFZ3T1hteGxXTkpfeS1sVWRad1IyaXRqOHY3U9IBeEFVX3lxTE1obUR6cXBYZ2pQQWd0dTU5OVVaanFLSVlsejBCaDZFT29LMnhXQ3JBc2N5M3Jqck8xMG5BcmJ5WmF0dTM4X1I3Y0lRT3dlai1Eb2FUVkRRdEcxaXlvNXBFdzBTN1N6bFdqOC10eDlwRGJfcnRobnRnVQ?oc=5",
+        "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "매머드 텐퍼센트 할인",
+        "title": "텐퍼센트커피, 겨울 시즌 음료 3종 출시…뱅쇼·유자진저티·대추쌍화차 선보여 - 뉴스플릭스",
+        "desc": "'매머드 텐퍼센트 할인' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RemhPakFEYVBQeEhta1czTWhyUTI2YVlUSXc0akktYzF2b3B5enBMUVVBV05HWnpjelAwb0tNdDFJQ1BpOTloaGxqUGxKdWE4M1Q4M0pVTElXbUY5aThiTlczaU9FV2pGcURROQ?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+      }
+    ],
+    "bakery": [
+      {
+        "source": "구글 뉴스",
+        "query": "파리바게뜨 뚜레쥬르 할인 이벤트",
+        "title": "신한은행 땡겨요, 크리스마스 케이크 사전예약 이벤트…최대 1만6000원 할인 - 퍼블릭타임스",
+        "desc": "'파리바게뜨 뚜레쥬르 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00d0lDSS02R1owbjZBU1V3c0RmTHc1UWlTellpbGo1Mjdkdm1VZ1hQWnhJSHl2OENibV8yZEwtTG94ak9tcDR0VHZxcVEzZThvYmFXR3NvYUpuOTBSVkNDN09oZDhJUDduMWfSAW5BVV95cUxNSUtfeWxHckNzUkxZRXR4UTRpRUh3NXp1MENzTzJkTHN5Smh0MGRKWmR0VkJCZkE0cGFxNDJMd0hFS1FFZHd2b3VKdzlkYmhZbWN5OHplc0hWd3kxSnktRzhsdHBleU1MTnZqVzVYUQ?oc=5",
+        "pubDate": "Mon, 23 Nov 2026 22:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "파리바게뜨 뚜레쥬르 할인 이벤트",
+        "title": "신한은행 땡겨요, 크리스마스 케이크 사전예약…최대 1만6000원 할인 - 나눔경제뉴스",
+        "desc": "'파리바게뜨 뚜레쥬르 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IVllXbEswMzJibTBXck1fa3hNdmM4aUwwdmFzQ2RjUF9nbTd0VEtXdV9zSXhMUmlPNjF4RklPTzVEZi01OTJ2RmxNOWhMa2xtT2dRNXlTN0o2MXVHNW41X3ZXZG1PS0dIbmw5dQ?oc=5",
+        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "파리바게뜨 뚜레쥬르 할인 이벤트",
+        "title": "뚜레쥬르·파리바게뜨·삼립, 신제품 간식빵 출시·네이버페이와 할인 프로모션 진행·‘저당핏 샐러드’ 2종 선보여 - 여성소비자신문",
+        "desc": "'파리바게뜨 뚜레쥬르 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rbElCSTA5aVhidFNycmVXT0x3LTc3WTduVlpCamlaeXpBc3JxR3h0RDhCa3l2WnhqZ19pUXpkRVR0X1RJRWNVTjZubFhzMndxdVk3RTRsWFVZUlY4Y0xHWDNwUjEyNms?oc=5",
+        "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "파리바게뜨 뚜레쥬르 할인 이벤트",
+        "title": "신한은행 땡겨요, 크리스마스 케이크 최대 1만6천원 할인 - 이뉴스투데이",
+        "desc": "'파리바게뜨 뚜레쥬르 할인 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTElNYlpySmlVOWlIX2Vtd040bHJPM256cHVJV2tVSkVJNkpfN000V0YzaVJBSWc1U3RlQ1ZibXJaaDB3aXF0OXpvbFlTYUNpS2xDZE9WY3R1X2pXZzl2R3RLM2FEd3JIMExFU2I3YnLSAXRBVV95cUxQS3VyZVhncy0tYnJqQ3J4aEVvalVFN0JtY05KWWhjNTUycVNwRkFtRW94Y1RkN010dmNMM3pqeDBpT2tvdE1tMXdVUktCR05Qc0J5UWJlcUtQMjNGcUVHdE9IQVlNWG9PMGc3eXJCODYzVGQ0eQ?oc=5",
+        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
+      }
+    ],
+    "food": [
+      {
+        "source": "구글 뉴스",
+        "query": "배달의민족 쿠팡이츠 쿠폰",
+        "title": "배민·쿠팡이츠, 연말맞아 배달 주문 최대 1만원 할인 - 뉴시안",
+        "desc": "'배달의민족 쿠팡이츠 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WSjVVdUwtRHRseXNtVVhGbmZXNml2cU5SX3E0QUxxVU9FME1WaGk3ZE1JTUt4NmUzN2o3eXRobjNZTWdYUjBYYWVCV0ZuOUhxWG1ubDRSTDJCQzdHeGNNamZLLW0xaWpDcUZkRA?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 07:51:13 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "배달의민족 쿠팡이츠 쿠폰",
+        "title": "홈파티 선물·배달 할인·나눔…식품·외식업계, 연말 특수 총력(종합) - 매일경제 마켓",
+        "desc": "'배달의민족 쿠팡이츠 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WllzcXVIZFhpRjJqSDRHY3dQS0Njd2dnMkliR3ZkZF9EQnFGUmQwX2lhRWVTU1RvTV80WkFYaWhmSE1oS1BFb2NqM0hiN3pZT2c?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 07:10:01 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "배달의민족 쿠팡이츠 쿠폰",
+        "title": "[기자의 눈] 1200억 공공배달앱 예산…′반짝 할인′만 되풀이할 건가 - KPI뉴스",
+        "desc": "'배달의민족 쿠팡이츠 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RdjM2MTEyU1hTY1RicHJoeXFTT1FBa2NnSTY3WkZZYlZFMjJxRW00QUNzY2RtcmY2WmpyVXNFNUlEWFo0cjJXMmZFRW1mUDZPS1hGUlYxTdIBU0FVX3lxTFBRWHhWTjBpcEdEaTYxdFRGTk9VcGtYWncxeGpxbTRUQ19ubkh5QVJXbnp4OGNHSUQtYl84MU4wRzJtU3lVb2pPc3lHMU0zQXRDa2lF?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:30:09 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "배달의민족 쿠팡이츠 쿠폰",
+        "title": "배민·쿠팡이츠 대항마 키운다… 정부, 상생배달앱에 1240억원 투입 - 현대경제",
+        "desc": "'배달의민족 쿠팡이츠 쿠폰' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Zk5rdlJfREE0Q0kwVklyU05SSzFyeTBTUHBhaHBuRU9EeGJiWFNfaFlQTDRxcHBRcVRqdXl6WU9JajV0WFhZSDl1dEdyM0tfN29ZMkNHcXUyTXp2WXNWZnB3dmFiWGxkLTN3?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 01:07:12 GMT"
+      }
+    ],
+    "fashion": [
+      {
+        "source": "구글 뉴스",
+        "query": "무신사 세일 쿠폰 이벤트",
+        "title": "최저가부터 롯데리아 협업까지… 무신사, ‘무진장 블프’ 개막 - 패션비즈",
+        "desc": "'무신사 세일 쿠폰 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NcEJmeERfOTN6b0xEd3JnWExDbnVUMnpRR2lCTGU4N1QtRmozb0t3RGptNXBqYngwSTc1YUdoWkVCaV95WTJ2RU1oVzgyRUtS?oc=5",
+        "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "무신사 세일 쿠폰 이벤트",
+        "title": "무신사, '여름 블랙프라이데이' 개최…\"최대 80% 할인 쿠폰\" - 연합뉴스",
+        "desc": "'무신사 세일 쿠폰 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bDJPT2txckJqd3BrejJTZ3l4VklYeWtoREp0U0xYRlFpdzRwc1Z6R1c5LTJHSC00Z2tYdWFvVXlVc1NGa2VMd2lYbGllNzh0YXFfTDdGbzBrVlXSAWBBVV95cUxQRHdxak1sMWhsdkhQcHVGWExGOG1TdGg5emY4VHlMTlBia1F3VDh4X21sb29SR1BLQW1FMmd1cjhhdk5JWE5ldVJLRXVFNU5EVXhMcE51cG9OUldWZGlwaVo?oc=5",
+        "pubDate": "Fri, 12 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "무신사 세일 쿠폰 이벤트",
+        "title": "무신사, '무진장 26 겨울 블프' 개막··· \"패션부터 버거까지\" 일상 곳곳으로 무진장 혜택 넓힌다 - 무신사",
+        "desc": "'무신사 세일 쿠폰 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aU3I3NHRtOHoyampnTVVEeXBGcGJhdHlfcXdOamtyTVZ4enlhdGhqZUxCemNnRGNvaHRCblpzc19fSXdRV2hkVWNfZ1dTZFUtM2k3WXNGSTVTMjZpWHczcw?oc=5",
+        "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "무신사 세일 쿠폰 이벤트",
+        "title": "무신사, 전국 매장·온라인서 상반기 결산 세일 - 지디넷코리아",
+        "desc": "'무신사 세일 쿠폰 이벤트' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ycFBEUi12Ql84U1lUX24taWduTXUxUTU2bDhsbE4waUlPclNHMm9nam9YcDZyVzNoeWNKTU9CYlNsamJlc0dtYmhWdmYtQV80aWlzdUZB?oc=5",
+        "pubDate": "Fri, 17 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "유니클로 탑텐 자라 스파오 세일",
+        "title": "유니클로부터 자라까지, 11월 '블프' 기간에 뭐 살까? - 에스콰이어 코리아",
+        "desc": "'유니클로 탑텐 자라 스파오 세일' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82anVKYk1DM0k4bHdub3NoZHZSQW1ZYVNuUXpicmhoQjIxYUJhWUNiODZjWVJoRkN4RThRQ1M4RmJERW01TENZenhScmViVWNMWDlKemhhWHhqdw?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "유니클로 탑텐 자라 스파오 세일",
+        "title": "2026 SPA 브랜드 세일 완전 분석 H&M · 자라 · 에잇세컨즈 · 스파오 · 유니클로 · 탑텐“진짜 싸게 사는 타이밍은 따로 있다” - 네이버 프리미엄콘텐츠",
+        "desc": "'유니클로 탑텐 자라 스파오 세일' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQm1KZFk0ZWF3V2UwWF9BZXY1Y0MzMlA3Uk1zTFpVMzVCRmZaR2JJbk83MHdMXzdLc1g3d09keUl6SUpaZFNTNkR6bC1yd1BKVXB4eC03TGFmLXpiVmdyc0p4NHN2X0hSUjYwOURXd3RrOUxzTTV1SV96czc2ZjlFbi1ZLWVDaEl1NHJn?oc=5",
+        "pubDate": "Tue, 17 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "유니클로 탑텐 자라 스파오 세일",
+        "title": "패션업계, 5~6월 여름 세일 총력전… SPA·플랫폼 할인 경쟁 본격화 - 패션비즈",
+        "desc": "'유니클로 탑텐 자라 스파오 세일' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wa3BwbDJ1Qk5OdVh2S2xBSHNBRGZIeEZPNUZsR1VReWw4bGdrX0RHTEFGQmU2TnZWMTFHbngxNlEwYmpPLS02RS1USzZ3eHlr?oc=5",
+        "pubDate": "Thu, 14 May 2026 07:00:00 GMT"
+      },
+      {
+        "source": "구글 뉴스",
+        "query": "유니클로 탑텐 자라 스파오 세일",
+        "title": "무신사부터 자라까지! 놓칠 수 없는 '2026 블랙 프라이데이' 일정 - 에스콰이어 코리아",
+        "desc": "'유니클로 탑텐 자라 스파오 세일' 관련 최신 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtT1FlOFNycmRpeDE1WEtnYmRlZnQwemZxMGtTRENmNHBEZFhUMDFvN0ZrSGdTNzZXV0N1Z2hEYlNYX0NCbHJMcEV0b3JDb2FNQ3FNSVQ3MjZXZw?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT"
+      }
+    ]
+  }
+}
