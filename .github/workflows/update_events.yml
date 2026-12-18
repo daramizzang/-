@@ -2,8 +2,8 @@ name: Update Olive Radar Events
 
 on:
   schedule:
-    - cron: '0 23 * * *' # 매일 한국 시간 오전 8시 실행
-  workflow_dispatch: # 수동 실행 버튼 활성화
+    - cron: '0 23 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
