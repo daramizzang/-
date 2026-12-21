@@ -21,6 +21,8 @@ jobs:
           python-version: '3.11'
 
       - name: Fetch latest events
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python fetch_events.py
 
       - name: Commit and push events.json
