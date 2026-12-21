@@ -13,13 +13,14 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-# 각 카테고리별: 공식 이벤트 페이지(직접 시도) + 최근 7일 구글 뉴스(보완)
+# 각 카테고리별: 공식 이벤트/신메뉴 페이지(직접 수집) + 최근 7일 구글 뉴스(자동 보완)
 CATEGORIES = {
     "gov": {
         "name": "정부/청년지원금",
         "direct_urls": [
             "https://www.youthcenter.go.kr/jynEmpSptNew/jynEmpSptList.do",
-            "https://www.gov.kr/portal/rcvfvrSvc/main"
+            "https://www.gov.kr/portal/rcvfvrSvc/main",
+            "https://hyetaekmoa.kr/"
         ],
         "queries": ["청년 지원금 신청", "보조금24 혜택", "온통청년 지원"]
     },
@@ -48,28 +49,51 @@ CATEGORIES = {
     "cafe": {
         "name": "카페",
         "direct_urls": [
-            "https://www.mega-mgccoffee.com/bbs/?bbs_category=1",
-            "https://composecoffee.com/notice"
+            "https://www.mega-mgccoffee.com/bbs/?bbs_category=3",
+            "https://composecoffee.com/event",
+            "https://mmthcoffee.com/#new",
+            "https://www.baristapaulbassett.co.kr/whatsNews/event/List.pb",
+            "https://paikdabang.com/news/?cate=event",
+            "https://sulbing.com/index.php",
+            "https://www.gong-cha.co.kr/brand/content/eventlist"
         ],
-        "queries": ["메가커피 컴포즈 할인 이벤트", "스타벅스 할인 이벤트", "매머드 텐퍼센트 할인"]
+        "queries": ["메가커피 컴포즈 신메뉴 이벤트", "스타벅스 폴바셋 신메뉴 이벤트", "빽다방 설빙 공차 이벤트"]
     },
     "bakery": {
         "name": "간식/베이커리",
         "direct_urls": [
+            "https://www.paris.co.kr/",
             "https://www.paris.co.kr/promotion/",
-            "https://www.tlj.co.kr:7008/community/news/list.asp"
+            "https://www.tlj.co.kr:7008/community/event_tpl/list.asp",
+            "https://www.sungsimdang.co.kr/51"
         ],
-        "queries": ["파리바게뜨 뚜레쥬르 할인 이벤트", "성심당 아티제 이벤트"]
+        "queries": ["파리바게뜨 뚜레쥬르 신메뉴 이벤트", "성심당 아티제 신메뉴 이벤트"]
     },
     "food": {
         "name": "외식(식당)",
-        "direct_urls": [],
-        "queries": ["외식 프랜차이즈 할인 이벤트", "배달의민족 쿠팡이츠 쿠폰"]
+        "direct_urls": [
+            "https://www.mcdonalds.co.kr/kor/promotion/list",
+            "https://www.burgerking.co.kr/event/ongoing",
+            "https://www.lotteeatz.com/event/main",
+            "https://momstouch.co.kr/promotion/list.php",
+            "https://blog.naver.com/smartbaedal"
+        ],
+        "queries": ["맥도날드 버거킹 롯데리아 신메뉴 이벤트", "맘스터치 신메뉴 할인", "배달의민족 쿠팡이츠 요기요 이벤트 쿠폰"]
     },
     "fashion": {
         "name": "패션",
-        "direct_urls": [],
-        "queries": ["무신사 세일 쿠폰 이벤트", "에이블리 29CM 크림 세일", "유니클로 탑텐 자라 스파오 세일"]
+        "direct_urls": [
+            "https://www.musinsa.com/main/musinsa/sale?gf=A",
+            "https://www.musinsa.com/campaign/mssp_26seasonoff/0?entry=custom_pan",
+            "https://www.musinsa.com/campaign/2026seasonoff2/0?entry=custom_pan",
+            "https://www.29cm.co.kr/store/event",
+            "https://mobile.a-bly.com/",
+            "https://www.uniqlo.com/kr/ko/feature/limited-offers/women",
+            "https://www.uniqlo.com/kr/ko/feature/sale/women",
+            "https://display-topten10.goodwearmall.com/event/list",
+            "https://www.spao.com/"
+        ],
+        "queries": ["무신사 29CM 세일 이벤트", "에이블리 지그재그 세일 쿠폰", "유니클로 탑텐 스파오 세일"]
     }
 }
 
@@ -88,10 +112,10 @@ def summarize_with_gemini(raw_text, source_name):
         return None
     url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={urllib.parse.quote(GEMINI_API_KEY)}"
     prompt = (
-        f"다음은 '{source_name}' 이벤트/할인 페이지에서 추출한 텍스트입니다. "
-        "실제 진행 중인 이벤트나 할인·혜택 정보만 골라 1~2문장으로 핵심만 요약해 주세요. "
-        "기간이나 할인율이 보이면 꼭 포함하고, 이벤트 내용을 찾기 어려우면 '공식 이벤트 페이지에서 최신 혜택을 확인하세요.'라고만 답하세요.\n\n"
-        f"텍스트:\n{raw_text[:2500]}"
+        f"다음은 '{source_name}' 공식 홈페이지/이벤트 페이지에서 추출한 텍스트입니다. "
+        "할인 혜택뿐만 아니라 '신메뉴 출시', '진행 중인 이벤트/프로모션' 정보도 모두 포함해서 1~2문장으로 핵심만 요약해 주세요. "
+        "기간, 메뉴명, 할인율이 보이면 꼭 포함하고, 구체적인 내용을 찾기 어려우면 '공식 이벤트 페이지에서 최신 신메뉴와 혜택을 확인하세요.'라고만 답하세요.\n\n"
+        f"텍스트:\n{raw_text[:2800]}"
     )
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}]
@@ -100,8 +124,7 @@ def summarize_with_gemini(raw_text, source_name):
     try:
         with urllib.request.urlopen(req, timeout=15) as res:
             data = json.loads(res.read().decode("utf-8"))
-            summary = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-            return summary
+            return data["candidates"][0]["content"]["parts"][0]["text"].strip()
     except Exception as e:
         print(f"[Gemini API Error] {source_name}: {e}")
         return None
@@ -121,7 +144,7 @@ def fetch_direct_page(url):
             return {
                 "source": "공식 홈페이지",
                 "title": f"[{domain}] {title[:40]}",
-                "desc": summary or "공식 이벤트 페이지에서 최신 할인·혜택 정보를 직접 확인하세요.",
+                "desc": summary or "공식 이벤트 페이지에서 최신 신메뉴·할인·이벤트 정보를 직접 확인하세요.",
                 "link": url,
                 "pubDate": datetime.now(KST).strftime("%Y-%m-%d 기준")
             }
@@ -130,7 +153,6 @@ def fetch_direct_page(url):
         return None
 
 def fetch_google_rss_7d(query, limit=3):
-    # when:7d 를 붙여 최근 7일 이내 기사만 수집
     rss_query = f"{query} when:7d"
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(rss_query)}&hl=ko&gl=KR&ceid=KR:ko"
     items = []
@@ -162,13 +184,13 @@ def main():
     for cat_id, info in CATEGORIES.items():
         collected = []
 
-        # 1순위: 공식 홈페이지 직접 시도
+        # 1순위: 공식 홈페이지 직접 수집 + Gemini 요약
         for url in info.get("direct_urls", []):
             item = fetch_direct_page(url)
             if item:
                 collected.append(item)
 
-        # 2순위: 최근 7일 이내 구글 뉴스 보완
+        # 2순위: 최근 7일 이내 구글 뉴스 자동 보완
         seen_titles = set()
         for q in info["queries"]:
             for item in fetch_google_rss_7d(q, limit=3):
@@ -177,7 +199,7 @@ def main():
                     seen_titles.add(key)
                     collected.append(item)
 
-        result["categories"][cat_id] = collected[:12]
+        result["categories"][cat_id] = collected[:18]
 
     with open("events.json", "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
