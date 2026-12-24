@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 08:25 KST",
+  "updatedAt": "2026-12-25 08:28 KST",
   "categories": {
     "gov": [
       {
@@ -7,7 +7,7 @@
         "title": "[www.gov.kr] 홈 | 혜택알리미 | 정부24",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://www.gov.kr/portal/rcvfvrSvc/main",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
@@ -23,21 +23,28 @@
         "title": "[www.hanacard.co.kr] ϳī",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://www.hanacard.co.kr/OPI41000000D.web",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "KB국민카드, GS25 20% 할인…현대카드, NOL 신상품 출시·하나카드, 디자인 공모전 수상작 선정 - 토요경제",
-        "desc": "'현대카드' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DNUVBYmhzQkFDaVluV2Q1bkZoRU1aR3hoSFpMdk5yaUM3aFMtUGdTcmM0ZWlsMmtNZ3ZCWkpLSVJwam10VXJ0bXZWcUtTdzdPcDhyODYzckxlekFCUTdpatIBb0FVX3lxTE5Yd3hTQ3gxR1VTV0djUHpJa2xERV8yQ0NySU4tMzJqVGJkX3daTl80ZFIwTXJLOGl0aVQ2S2dndWNRamlndlNob0wtUTBDRFVZajExZ1lUSFQ0UHpHdE11RUFZVW9takFpQUNVNEZqUQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 02:01:16 GMT"
+        "title": "공차, 삼성·현대·신한카드와 연말 프로모션…제휴 할인 혜택 - 뉴스1",
+        "desc": "'신한카드' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTMDRMUzd6ZTRYZk03QU9pbmpzUXFSWHRpWGNmRmVHNVhiTlZFRnpfcWg0Y21YWTFkcEZ6LXFoSWN4MXZSaGRHdkJhOFdaUUJWWER3NjRkTGV6ZzVJ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 00:07:32 GMT"
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "현대카드, 일상에서 모아 여행에서 쓴다…NOL 카드 혜택 개편 - The PR 더피알",
+        "title": "공차 연말 할인 최대 30%…삼성·신한·현대카드 제휴 혜택 제공 - 뉴스탭",
         "desc": "'현대카드' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsQ25IM2RGanhBcWtaUlloTG92bVhXQkVidldYeGhpQ3VOdVA0RlRhb19scExLVzJhRlhvRWd0eGtnWEdTN285UzM2VVFMeTJOSjBwcl9xTHNOd0RpN0F2UjBFS3dSNzVLUFHSAW5BVV95cUxNbFR0aGpqY3FGMUNuYi1DNF9QUEg0Rm1ZamhqYzFvbDhTY2Y3RVhPTlVyT0JrWUUzQzR0eUZfR3FfRnhjRlB2eWpSOUFjbWkza0pkR3JPV3RhTzlPaWFrNnVhMGQ3VTV0YWtqNTNBZw?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 02:34:38 GMT"
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jalhMUTBkOF9RZGdoNDFiMlJ1UDRtU25JbmM0Y2FsYkhCMC1CRjVRY2NZOG9KSlRTWHhjSW9DMmpVYS1YQ3I5TU0zeUYyRjdyQUV0MWZrOHg2RUZrVDN2WldHcjdpSnpoc1RMZA?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:48:08 GMT"
+      },
+      {
+        "source": "최근 7일 뉴스",
+        "title": "카라이 와이키키 비치, 2027년 현대카드 더 블랙 회원에게 10% 할인과 매일 2인 조식 제공 - 이로운뉴스",
+        "desc": "'현대카드' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaTJETXZtQ1ZoWk5vOE1Pc0lCN2VlMEFBVmJNN0VIYmQ5Tks5TEpEbjlXdkM1THZKQzNZZzRKZHFHWE9aUVBSeHlaelp4MnB4bG1tVFJXaFVsS0ZZSjZIWTY2YXR4MWM?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 06:59:52 GMT"
       },
       {
         "source": "최근 7일 뉴스",
@@ -48,17 +55,10 @@
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "우리카드, 간편결제시 최대 15% 할인...' 카드의 정석2 PAY' 인기 - 서울이코노미뉴스",
+        "title": "우리카드 ‘카드의정석2 PAY’, 간편결제 최대 15%·OTT 30% 할인 - 뉴스워커",
         "desc": "'우리카드' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2QWFBVzdFOEhPcVE3aHBDYVZtYUhKdWg5Z2lja3cwdmVXdzVya0ZycWtBQjAyYVdEWHZ6VjUtQ1JUU2ZmUmR6cVJ3REQxVUlCa2ROQ0VGZGtjSHNxR2xVNGxtQWlqRmpfcXVUUTZB?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 01:11:00 GMT"
-      },
-      {
-        "source": "최근 7일 뉴스",
-        "title": "하나카드, 트래블로그 새해맞이 ‘트블세뱃돈’ 이벤트 실시 - 사회적경제뉴스",
-        "desc": "'하나카드' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE16enkxSW1YcjhQWC1pQWx3aUdlRzlWS2NpSTJyRU5jZ2tydnl5dUJMTXBVMWYzMXcwdGZKXzZDTQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 00:47:00 GMT"
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CVFBGdVVabmtNR1hKV2owamh0R01HRG9XS092QnJrVGJrSGNzdWgtTEtZNmltQmpfbko1TmZIMVRoeGlqNi0tYjVPNkdINkRHT0ZvTWczaDQ3azY5Q3FfVXRrYXZ0OUx3akVPbk04cljSAXRBVV95cUxOSVEwdzhrdEF3eFRtdGhnclJtbEVTOXJUaF84Z0xGNHQ5VXliZnZMZGFOdnVrNmFwc24zTFZhS3Z0U3pJeF9SYWlRQmFsdUstZW9jMmlpdWRoTm12V3g4c0JJTVNWczBmWGN3ZHRQcUNXTUQ1YQ?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 00:40:58 GMT"
       }
     ],
     "life": [
@@ -78,10 +78,17 @@
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "\"인터넷 지원금 준다길래\"…알뜰폰 개통했다가 '범죄용 대포폰' 전락 - 뉴시스",
+        "title": "태광그룹 티플러스, 연말 맞아 알뜰폰 요금제 할인 프로모션 진행 - 일요주간",
         "desc": "'알뜰폰' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MSGg4S0pFVkQ0eFVsck5YdU9RT2VpcVZpbUZIU2RvbGZEcjFzV1dZUUNnZzdpWFFxa3Z1TWRmbzB3OVpRQjVad1Z4VEgwdEZCYW84T0JUQ0g3TTdYaFFDeNIBeEFVX3lxTE1KRUE2SGkxU1NxZ0c2RmdFdWdXc1U2NDl6TDZkU3N4THAweEt6SWpGOWF4NkFpRzM4a3ZyVDNNTlBleVNrc2psTHVfNnJxY0llTVc5c1d4dWFVcHNjSjRTRGxrbEREM29rV3pNRmdGY0VjQ2NFa1FQNw?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 23:00:00 GMT"
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UeDQ3TGNuS054b1B5RXdXREFKdUxNck5YVzNaQ1VjUGF3Y1c4ZVQwalB5aXJCV1BnaU5ONlpUUjFMeFhBMzl0LWRCWE9KUTZBbXdBc3JXc0FMZDFFMDdpRmpKR203SFJFOXJwU0dyXzd4dkRwcVE3U9IBckFVX3lxTE9WVnJYODNzUHF1TlJBbmJnZlhfRGZiSWlzaE9fSzc0eUtocVNYTEpLc1hheEQ2Vml2cTYyT0o3MzZhbmFGWnczM3prNGtOM0ZRUU45R1hncTdvaV9BV1czdmZ2YV8yREJlbzJ0VjlYdmpYQQ?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 09:54:08 GMT"
+      },
+      {
+        "source": "최근 7일 뉴스",
+        "title": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석 - 유스연합",
+        "desc": "'알뜰폰' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BakFqRWxMN3NyRVZqdGVRUzZmRmZqTHQtM0NsYUJ2SXNFbkpmY3RGaVJCVG55SnB3OElueGdmQndIVlk3M1o3aUkwUHZWNHFWQzNV?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 04:56:46 GMT"
       }
     ],
     "culture": [
@@ -90,7 +97,7 @@
         "title": "[korean.visitkorea.or.kr] 대한민국 구석구석",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://korean.visitkorea.or.kr/main/main.do",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
@@ -104,79 +111,72 @@
       {
         "source": "공식 홈페이지",
         "title": "[www.mega-mgccoffee.com] 메가MGC커피",
-        "desc": "메가MGC커피에서 요기요 아메리카노 할인, 하나페이 및 신한 SOL페이 제휴 혜택과 함께 우주급 겨울 신메뉴, 샌드위치, 굿즈 및 깨먹 케이크 세트를 출시했습니다.",
+        "desc": "우주급 겨울 신메뉴 및 깨먹 케이크 세트가 출시되었으며, 요기요·하나페이·신한 SOL페이 등 다양한 제휴 할인 및 적립 이벤트가 진행 중입니다.",
         "link": "https://www.mega-mgccoffee.com/bbs/?bbs_category=3",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[mmthcoffee.com] 매머드커피",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://mmthcoffee.com/#new",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[www.baristapaulbassett.co.kr] 새소식 | PaulBassett",
-        "desc": "폴 바셋에서 연말 충전 이벤트와 2026 e-스탬프 이벤트가 진행 중이며, 딸기 시즌 및 윈터 스페셜 등의 신제품과 다양한 앱 할인 및 쿠폰 증정 프로모션이 제공되고 있습니다.",
+        "desc": "폴 바셋에서는 연말 충전 이벤트와 e-stamp 이벤트, DT데이 앱 할인 프로모션, 5만 원 이상 자동 충전 시 1+1 쿠폰 증정 등의 다양한 이벤트가 진행 중입니다. 또한, 딸기 및 윈터 스페셜 등의 신제품과 콜드브루, 서유 머그 2종도 함께 만나볼 수 있습니다.",
         "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/List.pb",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[paikdabang.com] 빽다방 ::: 소식 관리",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://paikdabang.com/news/?cate=event",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[sulbing.com] 설빙",
-        "desc": "말랑찰떡 생딸기 설빙, 순수딸기우유설빙, 생딸기 초코 와그작 설빙, 생딸기 말차젤라또 설빙, 생딸기그래놀라요거볼설빙 등의 생딸기 시리즈 신메뉴가 안내되어 있습니다.",
+        "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://sulbing.com/index.php",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[www.gong-cha.co.kr] 이벤트 | 공차",
-        "desc": "공차에서 카카오페이 15% 할인(12/24까지), 삼성카드 10% 할인(12/31까지), LGU+ 최대 50% 할인쿠폰 증정(12/31까지) 등의 결제 및 제휴 할인이 진행 중입니다. 또한 해리포터, 미피 콜라보를 비롯한 다양한 굿즈 프로모션과 현대카드 M포인트 20% 사용 혜택이 연말까지 제공됩니다.",
+        "desc": "공차에서 삼성카드 LINK 10% 할인, LGU+ 유플투쁠 최대 50% 할인 쿠폰, 현대카드 M포인트 20% 사용 혜택이 진행 중입니다. 또한 해리포터, 미피 등 다양한 콜라보 및 굿즈 프로모션이 진행되고 있습니다.",
         "link": "https://www.gong-cha.co.kr/brand/content/eventlist",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "메가커피, 신메뉴 ‘라 크레페 인페르노’ 출시 예고... 가격은? - 금강일보",
-        "desc": "'메가커피' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mZHgxdGxlLUp2NXFhcVRZUEVLNUNSSUM5cUphWlFxNzdNNUFER0tCT0RkYVYzRTFPVkhXOWlrN3IxRjR5R3FYak1IUWVpZWFvTHg1QjBNb1BSai04cFZXNHdZeHp5UUVTNFE?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 12:14:48 GMT"
-      },
-      {
-        "source": "최근 7일 뉴스",
-        "title": "매머드커피, 겨울 한정 신메뉴 3종 출시…18일까지 500원 할인 - 동아일보",
+        "title": "매머드커피, ‘디저트 페스타’ 신메뉴 7종 추가 출시… 라인업 확대 - Chosunbiz",
         "desc": "'매머드커피' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzaWFqTW0wZ25lYjFWUExqdmN4eWtOM2JSdER3eU4tSVRxWnN5ZUczcnRYSU5LTmpSZHhWVG9KMHhxRl9XYTJXUDk3Y3N2Y1RNYzVzaTFpdlp1cEs1UUNXcU80dFRqZ3pBRHB4V0ZqQWVyODZ6T1HSAWZBVV95cUxQVUZTaTdQcTNKX29zS0dWXzA4UDRsQlBRVzBMYW5GRDB6bDgtVmt5TFc1ZHdnTXZaM3g3cEgzUzJxZFJPSUlrSWxkeWhkalZvSTdsajNjS0t1U3B4ZnNLNHpjX3FPMmc?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOelVXYmU0c1p4eXhqaFh1Rm1neHJoNm15QngwbXBETGt5SFBhV2NVeEtSUWNqSEFDMjBjOUxFTHJsajdXZlB0bDlMOWlHQWZ1aFpXRXZtODBTd1kxRDNVM0tuZkFSVFgxTkZBWWZsN2ItZkVlNlUycmxzTThwSzZiVlJrZkgxRlRXanZ2YdIBoAFBVV95cUxNdXNqLTk5VkJsMHV2RmRLdjBSeDVUSDRfMjd1RndNWDYxUEVqaWw1a04zMTZ6bnhDNjF4dUhoQWdneXpUZ0tfSkFKM3N5ODNfeUptdEFjN05tZW5PbWQ3X2xrUkVxdm9uRy1IZVRjcVFEOVM3anNrX0tsM1E4aVdqYVItalJJeDg5SVgzQnBRODBPMDB0VlNDVDBfMzExTE11?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT"
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "매머드커피, 겨울 신메뉴 3종 출시 기념 할인 프로모션 - 아시아투데이",
-        "desc": "'매머드커피' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIaS1FLWl5X1VfSXNzaU1QQ0otYXo3dGVwMlF5dGotY3paejc5bW5fUVN3ejItTU44VXRoTXp6OVB3TmZUaFhpbVNKVHp2R2RVNnNsMkExYlk2QWZzS0x0UHJVaDRHaVh3YzNPSkNR?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT"
-      },
-      {
-        "source": "최근 7일 뉴스",
-        "title": "스타벅스, 연말 푸드 기획전…17·18·21일 40% 할인 - 뉴스핌",
+        "title": "이마트-스타벅스 가면 10% 할인 - 동아일보",
         "desc": "'스타벅스' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQ3lMaDBGVkFBbXNfRUY2QkJreTM3Tmdlelp3bk1lbDI5S014Z2Qzb0h0dkk2MVoxVXNFY2JJekZ6aFIwTF9CX0g3YUZJSkJqU1I5RkwxbnZPWWNI?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 04:55:00 GMT"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hQ0V1VU5VUTZFRnFNellOeVNNeDdYckdnaldxNEk0LV9hQVRZRmY1N3FIMUMyQTdRSGViTDF6N0tZMjN2eGR0NGVoYlY2Rk5XNUdzZ0NXMXVtY1VuazJreVJsQWIzSkIybTJjM3V0OENkNWdZWVHSAWZBVV95cUxOcnoyaTBMQjc0VmJfQU1xSEU2R3NYWEtwQWl4S2hNbWppZXJodXVZekx3WmNFSDJ6M25JSWpzaW9nRU5WU2t0enJyeHRYcDhnRkthQ1dELXBGcUR5WXA5Z3p3T3YzLVE?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 19:30:00 GMT"
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "스타벅스, 연말 홈카페 수요 공략…푸드 상품 최대 40% 할인 - 산경투데이",
+        "title": "스타벅스 신메뉴 리치 밀크 카페 라떼 - 브런치",
         "desc": "'스타벅스' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Um9Vd3p2alRzdU9TUzQ1TmZKXzhGenBRV2JMdDNpZzlHWWFvQkZSdUsyZ0pobURPbHdZeGx5NFJzeDJNYndBbTM4d1E3VzQxWE5yeVAtZ3Bnb2l0T0FCUkhmMEt6bmI0NGRDcFZURWXSAXRBVV95cUxNNXktSzRLM3ZJR0xGYmFicGJ4OVQ0d1preXRkbUVJeW51N0E3cVNGZ0NINnp2aVBjZlFXZjJMYkczSkF2UWFtMG14ODMzb2NBSkN3dXMyT1M3NzNZQ0Z6OUNuNWtuUHB1bDJwYVZzYngzalJHMw?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 00:12:13 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LcW5LeTNrcmZTemVkbzZYOW42bFNfSkd5TVZzSEh1LUJYNXV6TWgyZ3E5eVZLSWtBM2Q0cThQSnoxX0N6ZUdORXN3TlpIVTQ?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 19:46:14 GMT"
+      },
+      {
+        "source": "최근 7일 뉴스",
+        "title": "공차코리아, 주요 카드사와 연말 제휴 프로모션 진행 - 비욘드포스트",
+        "desc": "'공차' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10T1N4VV9FWl83aWZkX2VlMmZ0cjZUQkJka2ktVXZpZ0JtR045UEVDYnlVS2VUeFhGc0NkVVZyanV4b1F3SHYxb0RxUlhleFFtQ3hnbUJnTnlyR0F6bE15VHJUbjBKck95aGJ2U3RubUxKdUl0VHlWN3pmRUw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 06:14:25 GMT"
       },
       {
         "source": "최근 7일 뉴스",
@@ -184,29 +184,22 @@
         "desc": "'공차' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UYWItTC1JY01IS1lSVnVndmNJcFdtRDVCRTROUU1hMnl2T3NTNnBGbzQ3dm1seXE0cldEaWFLek1VdU5BbHNPTVQyOEtOWXdPZmxEOWR0TTVTSXdPUTRfOXpuNlRqYnhDOUE?oc=5",
         "pubDate": "Tue, 22 Dec 2026 05:38:04 GMT"
-      },
-      {
-        "source": "최근 7일 뉴스",
-        "title": "공차코리아, 브리또 신메뉴 3종 출시 - 벤처타임즈",
-        "desc": "'공차' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aV3ZtZ0NhRlFsakFJQU5lSnJfbmdoRkJMSlNVNk12S1pjRlFfeWU0NTc1WDg2NDhXaGNOazNrMVNZYlNMaXhldzE5bk5LV2d3eTl0WGFKOHFQSGRabmFWYlp0YUFUZw?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT"
       }
     ],
     "bakery": [
       {
         "source": "공식 홈페이지",
         "title": "[www.paris.co.kr] 파리바게뜨",
-        "desc": "파리바게뜨는 홀리데이 케이크 최대 50% 혜택과 생크림샤르르 사전예약 시 포토카드 및 키트 증정 이벤트를 진행 중이며, KT 멤버십 1만 원 이상 구매 시 4천원 할인 혜택을 제공합니다. 또한 신메뉴로 '베리밤' 케이크 시리즈와 파란라벨 건강 신제품, 치즈 신상품 등을 선보이고 있습니다.",
+        "desc": "파리바게뜨에서 홀리데이 케이크 최대 50% 혜택, 모바일교환권 사용 시 해피포인트 최대 2만P 적립, KT 멤버십 1만 원 이상 구매 시 4천원 할인 등의 다양한 프로모션을 진행 중입니다. 또한 메밀 신제품, 치즈 신제품, 생크림 및 '베리밤' 케이크 등 겨울 시즌 메뉴를 선보이고 있습니다.",
         "link": "https://www.paris.co.kr/",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[www.paris.co.kr] 프로모션",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://www.paris.co.kr/promotion/",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
@@ -257,14 +250,14 @@
         "title": "[www.mcdonalds.co.kr] What's New > 프로모션소식 | 맥도날드",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://www.mcdonalds.co.kr/kor/promotion/list",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[www.burgerking.co.kr] 버거킹",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://www.burgerking.co.kr/event/ongoing",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
@@ -275,10 +268,10 @@
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "\"대상은 와퍼\" 2026년 '버거킹 어워즈' 최대 40% 할인 - 뉴데일리 경제",
+        "title": "\"최대 40% 할인\"…버거킹 연말 어워즈 프로모션 - 아시아경제",
         "desc": "'버거킹' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41aGtTV0o1SWk4TUloWktYRC1zakVWWGgtaUVCVWdLWk54MVdLemlFMXpIRTJTNmlRN3JwLXlmM0lGOE9BNE5GeXl0NU9iSkx5bTg2WkFLQlYxWmZoMWRjU2pZdUl1MjZ1Tks0a2EzZzRwNlZsZXRfVVpXVdIBgAFBVV95cUxQY1JyMGJzNjE3eldhbkVqYU9TQTktVlEzaEVfcDZDeEsyUDJYcHdYbllhUURqeTZ3Rkt5NzgwdUdrTVQ3UUc3WWxZSVRKNWtBa3FUb1dNa1R2ZVNqd040UkVNMHpPa0diUURvTHdzZ29VRlY4VWIwVFBhSEJBdWdBNA?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 01:48:55 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqQy1kMUtIR0o3X09naWFkV0JuZjZudk9IdFd3a25aOTl1enVka3BKbzRld3Q1bVVfNU9vZ1gzMzZxZ25LNjNLR3M1alJ3SXNiclhqaVJtckFveUZyUWhoMw?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 23:50:53 GMT"
       },
       {
         "source": "최근 7일 뉴스",
@@ -286,13 +279,6 @@
         "desc": "'롯데리아' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQzVaWVBfeXZnbUdfMzJuUGZfYWI4YlBLcGZVaXlVUnBDX0taOTVKN3g1ZzhoMl90Q2Z2NjhlaGFMeGZGX3FMcDJnZjhfajNQV01fbGZR?oc=5",
         "pubDate": "Wed, 23 Dec 2026 14:18:15 GMT"
-      },
-      {
-        "source": "최근 7일 뉴스",
-        "title": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시... 신메뉴도? - 금강일보",
-        "desc": "'롯데리아' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkYTNUNGJJWWwxS082MjIxbFAwUWdpcmpTMDNobXZ5MlctUEdFYmIzeF9hMEN4WVFtS0xCemIxNDdFZ3dlbXFSWEY0UjFRRF81RjhhOWY5Qi14LXBRd2J2STFaczNzWGVBcFE?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 09:52:06 GMT"
       },
       {
         "source": "최근 7일 뉴스",
@@ -355,16 +341,16 @@
       {
         "source": "공식 홈페이지",
         "title": "[display-topten10.goodwearmall.com] 이벤트 | 탑텐(TOPTEN10) | 공식 브랜드 온라인몰 | 공식 온라",
-        "desc": "탑텐 공식몰에서는 신규 가입 혜택과 홀리데이 기프트 이벤트, 연말 특별 혜택 및 리뷰 작성 포인트 적립 이벤트가 진행 중입니다.",
+        "desc": "탑텐(TOPTEN10)에서는 신규 가입 혜택, 홀리데이 선물 및 연말 특별 혜택 이벤트가 진행 중이며, 리뷰 작성 시 포인트 지급 및 앱 전용 혜택을 제공하고 있습니다.",
         "link": "https://display-topten10.goodwearmall.com/event/list",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "공식 홈페이지",
         "title": "[www.spao.com] 우먼 홈 | 스파오닷컴 공식 스토어",
         "desc": "공식 이벤트 페이지에서 최신 혜택을 확인하세요.",
         "link": "https://www.spao.com/",
-        "pubDate": "2026-12-24 기준"
+        "pubDate": "2026-12-25 기준"
       },
       {
         "source": "최근 7일 뉴스",
@@ -375,17 +361,10 @@
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "무신사, 브랜드 이월 재고 중고 시장에 푼다…‘유즈드 개러지 세일’ 첫선 - 디지틀조선일보",
+        "title": "무신사 뷰티, '갈아타영' 프로모션 첫 주 신규 고객 유입 효과 톡톡…125% 증가 - 전자신문",
         "desc": "'무신사' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTl9zbEx2dkt4anBXaXhON1A0SlEtcU9LYkhOQ2ZoSER3TndYamNZcjFfMnRtTmFXSUwwUlRuSHFhSGt0LU5HZ0tmSTFoWUNtVlBOOXl3M0EyYTcwNHh5bVhqeXh4aldNaTd1NGF0N3R1SnBnckJvWEFvRXpqZEdSVWpmTE9YM1nSAXtBVV95cUxPX0pMVFRTOHdBUFlka3g5eUtkYzE2TTRVT0hVY1NSQXMzRS1hdmNNYmRQQVlKYlhOWmFKT3dLUlFER1VOU1B1TGxnNzhaNFN2b0VSU0pEVkNETHctaWd3cWV0TjQwOWV6TEhrSjlmc2Y4aXRnUzNqNEF0Nnc?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 01:31:27 GMT"
-      },
-      {
-        "source": "최근 7일 뉴스",
-        "title": "에이블리 4910, 연말연시 맞아 홀리데이 세일…최대 80% 할인 - 핀포인트뉴스",
-        "desc": "'에이블리' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14ZGZWVW5scmJHTzVjR3JHU05WZm9xNUdkYkdNT2RYYzhOUjlJRnAwUjlRZWU3eHpxZWZIZXE0TVBiTVpURG93YlUzTE9KZ2szU09ocDlWSjIyZDlvZWlVdGRMWUt0c2V4ZE9CRlUwTXlCam_SAXdBVV95cUxPQ0duTnZ3MVVWSXQ1Y2NDM29fNlotdFk4UFhQYjU2ZXFXZ1N3NGpUNmhxbEtFcnZhdThJaHkxazVpdUEwUUc1M3I3bjJjMFk5TUo1TUdIR3pKN09VSmxLeTZOQzQ0Znlqal9qR21zUGNmcFU0ZFVlQQ?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 01:55:38 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jV1RsTEFTTnNRMUUxbTF0QnQxUXFvNTlWZ1g2emZTZzVyVEprTHRPd000dzdlTy15V1lPRFdFWGYtSmkwY0UxcG5oMGd6QQ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 00:36:33 GMT"
       },
       {
         "source": "최근 7일 뉴스",
@@ -396,6 +375,13 @@
       },
       {
         "source": "최근 7일 뉴스",
+        "title": "에이블리 4910, 연말연시 맞아 홀리데이 세일…최대 80% 할인 - 핀포인트뉴스",
+        "desc": "'에이블리' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14ZGZWVW5scmJHTzVjR3JHU05WZm9xNUdkYkdNT2RYYzhOUjlJRnAwUjlRZWU3eHpxZWZIZXE0TVBiTVpURG93YlUzTE9KZ2szU09ocDlWSjIyZDlvZWlVdGRMWUt0c2V4ZE9CRlUwTXlCam_SAXdBVV95cUxPQ0duTnZ3MVVWSXQ1Y2NDM29fNlotdFk4UFhQYjU2ZXFXZ1N3NGpUNmhxbEtFcnZhdThJaHkxazVpdUEwUUc1M3I3bjJjMFk5TUo1TUdIR3pKN09VSmxLeTZOQzQ0Znlqal9qR21zUGNmcFU0ZFVlQQ?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 01:55:38 GMT"
+      },
+      {
+        "source": "최근 7일 뉴스",
         "title": "카카오스타일이 운영하는 '지그재그'는 오는 23일까지 인기 이너웨어·파자마 브랜드 최대 86% 할인 '이너웨어 위크'를 진행한다고 11일 밝혔다. - 전자신문",
         "desc": "'지그재그' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
         "link": "https://news.google.com/rss/articles/CBMi-glBVV95cUxPcUpGM29nN3dBeGZ2aU9FLWFURmxzanlWZW9vNUtnYUtuTlFZd0xYOHg1SldrbXF1NjMwTW1kTFlyX3U4VU5kbjdXeF9XUDZiVWFWY2tQN3haSlFtLXBmb0F3dzJjbm95Y3JhTHpmWGVmMzZqSEdHLWpyQlF0ZmJzMmV2azBaUnpwU0xSaE84ZmZXR1pTaTlFU0F5OWtTZ1hrV29iZjZiTzZQYnVlcF81OXl4Zng4VG1XdUhQRzJwUzdFNER3YVJvYWVHR3gwMUtxYTk3RldyMFFoOFZxVHhVdER6dkdYRWVYdFQybWx0NndUUmdmTUZMVUttcVVwbmtNWm5DbUloOEw0RkszSG1ZNnJucEc0QkVEVWpEQXRTN0JOT0owdjBTcmxSSE81TXJyRmdISUp6dVFUblhmN2FrQjZucHZyQWRtYmg2RnJqbUZCOFRXTWJaXzJDdE1UaU0tX3VDc3VCMFZtNEpwVlpySGRSLXIwU0cyWmM1bFdSdW1fdmlIOWw1aE1KQ1UwRlQyVnF2N2lmUlpLTDhRSGczWjRlSUZMUkUxeTJmazVtOU1iSEtlYnh2ZnVGaloxbXprcWlZTk40bVcxNnB0ekRLYU9GSkZtX1c1U2x4cmQ3Rl8zSnhvelBsclhBT3Bxbmo5Y3JtT3hhY3RXeDg4OF9zSTFpdWZYUEI1S0hnTWVlN043TjZmWEd1Y1FxUEw4bG9lQVgzWHlDN1lXTjV4U0FWaW9UVDZ6a2RFMDFNNWtDUXFKSzJhSjFoN0MwcFVaTDQ2cW5JTFNNdHNrVWM1NER5MWJpTFhEd19kaldtNXIzUEp1X0NaMTlVMDNpWEVqVHU0VVRCQWhOekJrSk0yRnJrNklYZmVHU2JDZU1DY0p3NWxlMGRKOXdvTXpEOWtfQkw2QTYtdjV3QThxWEs3TlYySXlLdndOVHhNTEpmMjl2czJVVVF0TFpmb1FmMzEyVzVqSkN6NjBBbU1HMlZhWEtERHJjYjRiSkpmVGVtQzRTWktWWDJRaXE3TjhFNk5fbV9MNG1kVk43b2JUMU0wVUJoWXo0bUdwXzNHVWw3ZEduYVRweGFGb0htTzBDNVQtTXBNQ1lEZXVoTDk3ajBHWmdkR0xzQXhTUmZtV3duSWt1QjhjS29zdXJOS1BYVl93R1NUSEpXQmxtZWcxZmxfalBVRGplQS1XaTBjQVBFNk1ueDVsYUpXTU1CdG16bWkzNnl2bUM1bGg0b2FueVJCdTh5eEtBelk0VnNBTlplZVN0T05tVzVFczJxZ090QllIb0Q4eEF1N01fcHBPUC01ZjhSRHNrcnFvd1VxQjlKUVpJQVRkLWZscGtEZ3Y3Q3c0V1EtVFpUTF9nbnpONjNsV1dBN3NZWFR3M2ZTbl92RVVkWUdTcTF4YUlpaXFtWFRscnlSX3E2ZlBXSkhmSlBTeDhTZ3puNHBTMTFvaC1iMVdNMUpfaUYxb0JmeDJzTmoxWDVEMF9pOGU1SkNic1NkVFNTV1dXcER0ZnlZYTlqSlNmdU0zOGRhZHdJaGc2cHRBSjhFZmI1cERkMXdWaUR5Q1NpVWhsQzd6cU1CaGJ5cndyQlNXWGkxYzZBME1uQUUxdkd6WmZCeVZRSEVQNWpiejdQMngtd3VJREd1cHh1TjlNQUZ3YzVGSWRaMUJTRkc0dFh1dk96SGNBcmZBdw?oc=5",
@@ -403,10 +389,17 @@
       },
       {
         "source": "최근 7일 뉴스",
-        "title": "[단독] 유니클로, 내년 1월 휴대전화 본인인증 의무화… 1인 1계정 전환에 쿠폰 이전 불가 - 가치소비뉴스 컨슈머와이드",
+        "title": "유니클로, 두 달 연속 릴레이 세일… 감사제 직후 추가 인하에 ‘정가 신뢰’ 흔들 - 가치소비뉴스 컨슈머와이드",
         "desc": "'유니클로' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQWxNRTBvdXVaZHlsWXM2ZThFSmJhZHlNNGxQbWxUYmdfN1dVcDdwUFkyU2VEcGhTSTBGMU1rQTVqZEdnZ2hFZkYyazJzaXNranVQMTBlMVNHSnF6NmtOZjMwaEFmR1lVcE40RTlsSdIBc0FVX3lxTFBrVnpFMnJZaDJqVWtkLXZNUUZZMUo5TlIycGtCLXhLcm1rSXdXWHQ0NlRnUXV5aW1hWHpiSUFfajkyd1FHVUM3SVFDTkRqQlNYYWEyUGxNcTlKWnk1M2d5dnQzdjBJSGVZSnJtSG5NbEwxWEk?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 09:20:06 GMT"
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02M2lydGpGOVpPWFdwMjV2dkdPclozbTViZkk0X0lrY1pNRC1ZWm9MUW11S3hLVjZVMUIwbjRSN2lLcHFteU8weUVwWDVZc01oNlFWcGMtTmdqMDlkRXRBY3pKY05qSnlYV2FKSWZuVdIBc0FVX3lxTFBnX3RIUERwSHItYlRQUWlCczQxT0M2ZExtcy1OdUY3QktEQndKMWJLTC1kM2EzM3JFc0NUZnlJS3BxQTNxeVZyLUtMUTdkWDc5SHpXQTZUdUV5YzdrTUVvLVJSWjhVeWVQX3N3SF9QNnlPNmc?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 06:50:45 GMT"
+      },
+      {
+        "source": "최근 7일 뉴스",
+        "title": "유니클로, 전국재해구호협회에 대설·한파 대응 지원금 5억원 기탁 - KPI뉴스",
+        "desc": "'유니클로' 관련 최근 7일 이내 이벤트·할인 소식입니다.",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82OEtvNUI3aVFCUVpQcFFpU1dZX19ENUtjZ2szalBwaHV6MmRpTkVPel9FNlNjV2xGMnVPZGpHY0x6WFJLbm1JREctbnBpeDBwendQcUx3QdIBU0FVX3lxTE1qTkQwcFU2Z2hrMmE2ZDVlVDgwN3o4X2dYS3c1ZVF0SE1wU25oeHkwRDE4Y1R6VFBidmJveUo4bzJDVjNBU3ZOSW9ZdG9WODVRV2hz?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 05:43:27 GMT"
       }
     ]
   }
